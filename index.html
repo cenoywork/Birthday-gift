@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PIN SCREEN -->
+    <section id="lockScreen" class="lock-screen">
+
+        <div class="lock-card">
+
+            <div class="lock-photo-side">
+                <img src="images/pin.jpeg" alt="Birthday photo">
+            </div>
+
+            <div class="lock-pin-side">
+                <p>Enter the secret PIN to continue</p>
+
+                <div id="pinDisplay" class="pin-display"></div>
+                <p id="pinMessage" class="pin-message"></p>
+
+                <div class="keypad">
+                    <button onclick="pressPIN('1')">1</button>
+                    <button onclick="pressPIN('2')">2</button>
+                    <button onclick="pressPIN('3')">3</button>
+
+                    <button onclick="pressPIN('4')">4</button>
+                    <button onclick="pressPIN('5')">5</button>
+                    <button onclick="pressPIN('6')">6</button>
+
+                    <button onclick="pressPIN('7')">7</button>
+                    <button onclick="pressPIN('8')">8</button>
+                    <button onclick="pressPIN('9')">9</button>
+
+                    <button onclick="deletePIN()">⌫</button>
+                    <button onclick="pressPIN('0')">0</button>
+                    <button onclick="pressPIN('0')">♡</button>
+                </div>
+
+                <p class="lock-footer">A little gift made with love ♡</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN PAGE -->
+    <section id="mainPage" style="display: none;">
+
+        <header class="main-header">
+            <h1>birthday gift ♡</h1>
+            <p>A little something for your special day</p>
+        </header>
+
+        <!-- NAVBAR -->
+        <nav class="gift-nav">
+            <button class="nav-btn" onclick="openPage('profile', this)">Profile</button>
+            <button class="nav-btn" onclick="openPage('twenty', this)">Twenty</button>
+            <button class="nav-btn" onclick="openPage('readme', this)">Read Me</button>
+        </nav>
+
+
+        <!-- HOME -->
+        <section id="homePhoto" class="home-photo">
+
+            <div class="home-photo-container">
+                <img src="images/home.jpeg" alt="Birthday photo">
+            </div>
+
+            <div class="home-caption">
+                <h2>Happy Birthday ♡</h2>
+                <p>Today is all about you.</p>
+            </div>
+
+        </section>
+
+
+        <!-- PROFILE -->
+        <section id="profile" class="gift-content">
+
+            <div class="profile-container">
+
+                <div class="profile-photo">
+                    <img src="images/profile.jpeg" alt="Profile photo">
+                </div>
+
+                <div class="profile-text">
+                    <h2>a little about u</h2>
+                    <h3>Dafa Naufal Rabbani</h3>
+
+                    <p>
+                       He is the first child in his family.
+                       A boy who is responsible, 
+                       caring, and always tries his 
+                       best in everything. With a
+                       calm and kind personality, 
+                       he's someone who always
+                       stands by the people he loves.
+                       He may not show it often, but
+                       he truly cares deeply. For him,
+                       family, friends, and the people 
+                       he loves are everything.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TWENTY -->
+        <section id="twenty" class="gift-content">
+
+            <div class="twenty-container">
+
+                <h2>Twenty</h2>
+                <div class="photobooth-strip">
+
+                    <div class="photo-frame">
+                        <img src="images/foto 1.jpeg" alt="Memory 1">
+                    </div>
+
+                    <div class="photo-frame">
+                        <img src="images/foto 2.jpeg" alt="Memory 2">
+                    </div>
+
+                    <div class="photo-frame">
+                        <img src="images/foto 3.jpeg" alt="Memory 3">
+                    </div>
+
+                    <div class="photo-frame">
+                        <img src="images/foto 4.jpeg" alt="Memory 4">
+                    </div>
+
+                </div>
+
+                <p class="twenty-footer">
+                    Every little moment is worth remembering ♡
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- READ ME -->
+        <section id="readme" class="gift-content">
+
+            <div class="readme-container">
+
+                <h2>A Letter For You</h2>
+                <p>Click the envelope to open it.</p>
+
+                <div class="envelope" onclick="openEnvelope()">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="postcard">
+
+                        <h3>Dear Kak Dafa</h3>
+
+                        <p>Happy birthday!</p>
+
+                        <p>
+                            I hope your new age brings you lots of happiness,
+                            beautiful memories, and wonderful things.
+                        </p>
+
+                        <p>
+                            Never forget how special you are.
+                            Keep smiling and enjoy your day!
+                        </p>
+
+                        <p class="letter-sign">With love ♡</p>
+
+                    </div>
+
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-front"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="main-footer">
+            <button class="back-button" onclick="backToPIN()">← Back to PIN</button>
+        </footer>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
